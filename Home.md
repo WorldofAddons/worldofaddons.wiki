@@ -1,6 +1,6 @@
-Welcome to the worldofaddons wiki!
- _**World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment.**_
-Download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).
+ _**World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment.**_  
+
+Download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).  
 
 # What is World of Addons?
 World of Addons is an open source addon manager for World of Warcraft. Our goal is to provide an intuitive addon manager that does not mine user data.
