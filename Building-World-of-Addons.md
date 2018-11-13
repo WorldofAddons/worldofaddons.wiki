@@ -1,4 +1,3 @@
-# Building World of Addons
 You can download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).
 
 ## Development: Building Locally
