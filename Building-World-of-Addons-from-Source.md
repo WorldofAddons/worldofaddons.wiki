@@ -9,4 +9,5 @@ The following steps detail how to build World of Addons locally.
 2. Clone Repo `git clone https://github.com/WorldofAddons/worldofaddons.git`
 3. Install dependencies `npm install`
 4. Build `npm run build`
-5. (Extra Step) Package release `npm run build && npm run package-win`
+5. Run `npm start`
+6. (Extra Step) Package Windows release `npm run build && npm run package-win`
