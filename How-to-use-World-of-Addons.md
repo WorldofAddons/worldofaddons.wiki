@@ -10,4 +10,5 @@ Example screenshot:
 # Installing a New Addon
 1. Paste addon url (ex: https://www.curseforge.com/wow/addons/deadly-boss-mods) into the URL bar, hit enter.
    For WoWInterface it would look like https://www.wowinterface.com/downloads/info10636-Neuron.html
-DOCUMENT WIP
+
+![example](https://i.imgur.com/mIIHJL1.gif)
