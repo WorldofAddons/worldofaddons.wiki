@@ -1,5 +1,5 @@
 # Supported Sites
-World of Addons supports the following sites.
+World of Addons can install any addon from the following sites. We are planning to add support for more sites. Pull requests are welcome!
 * https://www.curseforge.com/wow/addons
 * https://www.wowinterface.com/addons.php
 
