@@ -2,6 +2,8 @@
 
 # Important
 1. [ Installation Guide ](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D)
+     * [Windows](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D#windows-installation)
+     * [MacOS/Linux](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D#macos-and-linux-installation)
 2. [ How to Use ](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Install-New-Addons)
 
 # Development
