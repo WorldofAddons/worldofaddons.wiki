@@ -1,12 +1,17 @@
 Download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).  
 
 # What is World of Addons?
-World of Addons is an open source addon manager for World of Warcraft. Our goal is to provide an intuitive addon manager that does not mine user data.
-From a development perspective, World of Addons is an application that uses a modular web-crawler to parse and install addons. This parsing also enables World of Addons to detect if an update is available. We plan to add support for more addon sites soon. In the meantime, development is active and ongoing. Pull requests are welcome! 
+World of Addons is an open source addon manager for World of Warcraft. 
 
-# What are releases? What are stable and nightly releases?
-When new code is merged into [/master](https://github.com/WorldofAddons/worldofaddons/tree/master) or [/dev](https://github.com/WorldofAddons/worldofaddons/tree/dev) branchs, the code is automatically packaged and deployed using [AppVeyor](https://www.appveyor.com/). This deployed "release" can be downloaded and run.
+Install any addon from [CurseForge](https://www.curseforge.com/wow/addons) or [WoWInterface](https://www.wowinterface.com/addons.php) by pasting the addon's URL into World of Addons and hitting "Enter".
 
-New deployments from [/dev](https://github.com/WorldofAddons/worldofaddons/tree/dev) are experimental, these are called "nightly" and may contain bugs or breaking modifications.
+World of Addons will handle installing, uninstalling, and checking/installing updates. 
 
-New deployments from [/master](https://github.com/WorldofAddons/worldofaddons/tree/master) are official "stable" releases and should have (most) bugs figured out.
+![Demo](https://i.imgur.com/mIIHJL1.gif)
+
+We plan to add support for more sites such as TuKi/ElvUI soon.
+
+This project was developed because we could not find a user-friendly, open source alternative to the Twitch/Curse client; a project that is very bloated and lacks transparency.
+
+World of Addons is written in javascript using Electron, Webpack, and React frameworks. 
+It uses a modular web-crawler to parse websites and install/update addons.
