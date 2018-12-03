@@ -10,12 +10,16 @@ If your computer can run WoW then you can run this.
 
 <img align="center" width="700" height="260" src="https://i.ibb.co/xM2V87n/extract.png">
 
+<br></br>
+
 3. Enter the location where you extracted the World of Addons Folder. Launch World of Addons by double-clicking `WorldOfAddons.exe`
-      
-     * Note: The following message pops up, simply click "More Info" and then "Run Anyway"
+
+     * Note: If following message pops up, simply click "More Info" and then "Run Anyway"
+
 <img align="center" width="304" height="240" src="https://i.ibb.co/2Ms1gTS/more-info.png">
 <img align="center" width="304" height="240" src="https://i.ibb.co/RhBqP9H/Run-anyway.png">
 
+<br></br>
 4. Click the Settings Icon in the top right corner and make sure the Install Location is set to your World of Warcraft Addon folder.
 <img align="center" src="https://i.ibb.co/98ZRnJ7/image.png">
 
