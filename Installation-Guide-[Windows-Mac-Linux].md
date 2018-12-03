@@ -6,7 +6,7 @@
 
 3. Enter the location where you extracted the World of Addons Folder. Launch World of Addons by double-clicking WorldOfAddons.exe
       
-     * Note: If this message pops up, simply click "More Info" and then "Run Anyway"
+     * Note: The following message pops up, simply click "More Info" and then "Run Anyway"
 
 # MacOS and Linux Installation
 World of Addons is cross-platform, but for now you will need to [build World of Addons from source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source).
