@@ -7,7 +7,7 @@
 2. [ How to Use ](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons)
      * [How To Install a New Addon](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons#how-to-install-a-new-addon)
      * [Changing Settings](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons#changing-settings)
------
+
 # Development
 1. [ Contributing ](https://github.com/WorldofAddons/worldofaddons/wiki/Contributing)
 2. [Building From Source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source)
