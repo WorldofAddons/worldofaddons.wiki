@@ -17,7 +17,7 @@ If your computer can run WoW then you can run this.
 <img align="center" width="304" height="240" src="https://i.ibb.co/RhBqP9H/Run-anyway.png">
 
 4. Click the Settings Icon in the top right corner and make sure the Install Location is set to your World of Warcraft Addon folder.
-<img align="center" width="304" height="240" src="https://i.ibb.co/98ZRnJ7/image.png">
+<img align="center" src="https://i.ibb.co/98ZRnJ7/image.png">
 
 # MacOS and Linux Installation
 World of Addons is cross-platform, but for now you will need to [build World of Addons from source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source).
