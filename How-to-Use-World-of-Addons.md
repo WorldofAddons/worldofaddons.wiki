@@ -2,6 +2,7 @@
 World of Addons can install any addon from the following sites. 
 * https://www.curseforge.com/wow/addons
 * https://www.wowinterface.com/addons.php
+
 We are planning to add support for others. Pull requests are welcome!
 
 # How to Install a New Addon
