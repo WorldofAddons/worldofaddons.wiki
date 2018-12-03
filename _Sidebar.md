@@ -13,4 +13,5 @@
 2. [Building From Source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source)
 
 # Other
-1. [Our Mission](https://github.com/WorldofAddons/worldofaddons/wiki/Our-Mission)
+1. [Advanced](https://github.com/WorldofAddons/worldofaddons/wiki/Advanced-Usage)
+2. [Our Mission](https://github.com/WorldofAddons/worldofaddons/wiki/Our-Mission)
