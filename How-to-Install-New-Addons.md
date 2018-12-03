@@ -7,3 +7,8 @@ World of Addons supports the following sites.
 1. Paste an addon URL into the URL bar, hit enter.
 
 ![example](https://i.imgur.com/mIIHJL1.gif)
+
+# Changing Settings
+1. In `Settings` ensure path to WoW addon folder is set correctly.
+Example screenshot: 
+![example settings](https://i.imgur.com/CyPRf8q.png)
