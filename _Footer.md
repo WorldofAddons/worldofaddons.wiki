@@ -1,0 +1,1 @@
+World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment.
