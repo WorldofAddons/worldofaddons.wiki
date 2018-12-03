@@ -1,6 +1,5 @@
-[Home](https://github.com/WorldofAddons/worldofaddons/wiki)
 
-# Important
+[Home](https://github.com/WorldofAddons/worldofaddons/wiki)
 1. [ Installation Guide ](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D)
      * [System Requirements](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D#minimum-system-requirements)
      * [Windows](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D#windows-installation)
@@ -8,7 +7,10 @@
 2. [ How to Use ](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons)
      * [How To Install a New Addon](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons#how-to-install-a-new-addon)
      * [Changing Settings](https://github.com/WorldofAddons/worldofaddons/wiki/How-to-Use-World-of-Addons#changing-settings)
-
+-----
 # Development
 1. [ Contributing ](https://github.com/WorldofAddons/worldofaddons/wiki/Contributing)
 2. [Building From Source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source)
+
+# Other
+1. [Our Mission](https://github.com/WorldofAddons/worldofaddons/wiki/Our-Mission)
