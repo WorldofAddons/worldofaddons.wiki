@@ -49,5 +49,5 @@ For example, if Deadly Boss Mods (DBM) is installed then addons.json will contai
 `
 
 
-You can export this file across multiple computers with World of Warcraft and World of Addons installed to synchronize or backup installed addons.
+You can export **`addons.json`** across multiple computers with World of Warcraft and World of Addons installed to synchronize or backup installed addons.
 
