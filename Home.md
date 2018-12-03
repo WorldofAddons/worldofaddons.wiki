@@ -1,7 +1,3 @@
-DOCUMENT WIP
-
-_**World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment.**_  
-
 Download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).  
 
 # What is World of Addons?
