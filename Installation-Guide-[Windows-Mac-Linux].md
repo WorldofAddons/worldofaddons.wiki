@@ -1,3 +1,7 @@
+# Minimum System Requirements
+Supported OS: Windows. For now, MacOS and Linux users will need to compile from source.
+If your computer can run WoW then you can run this.
+
 # Windows Installation
 
 1. Download the [latest WoA release](https://github.com/WorldofAddons/worldofaddons/releases)
