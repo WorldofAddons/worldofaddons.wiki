@@ -1,4 +1,4 @@
-As of version 0.6.9-nightly, World of Addons supports the following sites.
+World of Addons supports the following sites.
 * https://www.curseforge.com/wow/addons
 * https://www.wowinterface.com/addons.php
 
