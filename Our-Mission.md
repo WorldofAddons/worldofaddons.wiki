@@ -13,6 +13,6 @@ We’ve designed our client to be modular, we welcome development contributions,
 
 ----
 ### My motivation: @khlam
-I’m a very privacy-minded proponent of free, open-source software. I think Twitch’s addon business model is unethical because it’s not hard to install addons and I’m very against personal data collection. The Twitch client is bloated and unnecessary. Twitch does not deserve to profit off of addon developers; I want to create a system that does not rely on a centralized host.
+I believe in the concept of free, open-source software. I think Twitch’s addon business model is unethical because it’s not hard to install addons and I’m very against personal data collection. The Twitch client is bloated and unnecessary. Twitch does not deserve to profit off of addon developers; I want to create a system that does not rely on a centralized host.
 
 So my overall vision is to create a free addon management client that supports installing/updating/uninstalling any addon, keep it simple, keep it user-privacy focused, and motivate its development without money as an incentive.
