@@ -1,9 +1,9 @@
 We believe installing, updating, and uninstalling World of Warcraft addons should be simple.
 We believe in supporting World of Warcraft addon developers with an open source system.
 
-Our goal is to create a WoW addon manager that empowers the user with the following principals,
+Our goal is to create a WoW addon manager that accomplishes the following,
 
-1. The user is in full control of what they put on their computer.
+1. The user is always in full control of what they put on their computer.
 2. The user can update their addon installations when care to.
 3. The user can install any addon they want from any website that hosts addons, not just whats available in an addon client.
 
