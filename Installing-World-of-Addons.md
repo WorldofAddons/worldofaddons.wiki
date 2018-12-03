@@ -1,7 +1,3 @@
-World of Addons supports the following sites.
-* https://www.curseforge.com/wow/addons
-* https://www.wowinterface.com/addons.php
-
 # Windows Installation
 World of Addons is a
 1. Download the [latest WoA release](https://github.com/WorldofAddons/worldofaddons/releases)
