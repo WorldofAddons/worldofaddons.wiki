@@ -1,5 +1,7 @@
 Download the [latest World of Addons release here](https://github.com/WorldofAddons/worldofaddons/releases).  
 
+[ Installation Guide [Windows/Mac/Linux]](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D)
+
 # What is World of Addons?
 World of Addons is an open source addon manager for World of Warcraft. 
 
