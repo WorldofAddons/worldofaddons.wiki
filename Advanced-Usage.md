@@ -1,5 +1,5 @@
 # addons.json
-World of Addons stores a record of what addons a user has installed in `<Home Directory>\<username>\WorldOfAddons\addons.json`.
+World of Addons stores a record of all addons a user has installed in `<Home Directory>\<username>\WorldOfAddons\addons.json`.
 
 
 On Windows this is `C:\Users\<username>\WorldOfAddons\addons.json`.
@@ -47,4 +47,5 @@ For example, if Deadly Boss Mods (DBM) is installed then addons.json will contai
     ]
   }
 `
+You can export this file across multiple computers with World of Warcraft and World of Addons installed to synchronize or backup installed addons.
 
