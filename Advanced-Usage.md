@@ -1,5 +1,5 @@
 # addons.json
-World of Addons stores a record of all addons a user has installed in `<Home Directory>\<username>\WorldOfAddons\addons.json`.
+World of Addons stores a record of all installed in `<Home Directory>\<username>\WorldOfAddons\addons.json`.
 
 
 On Windows this is `C:\Users\<username>\WorldOfAddons\addons.json`.
