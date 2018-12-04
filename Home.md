@@ -3,7 +3,8 @@ Download the [latest World of Addons release here](https://github.com/WorldofAdd
 # What is World of Addons?
 World of Addons is an open source addon manager for World of Warcraft. 
 
-Install any addon from [CurseForge](https://www.curseforge.com/wow/addons) or [WoWInterface](https://www.wowinterface.com/addons.php) by pasting the addon's URL into World of Addons and hitting "Enter".
+Install any addon from [CurseForge](https://www.curseforge.com/wow/addons) or [WoWInterface](https://www.wowinterface.com/addons.php).
+Simply copy & paste an addon's URL from your browser into World of Addons and hit enter!
 
 World of Addons will handle installing, uninstalling, and checking/installing updates. 
 
