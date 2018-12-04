@@ -1,5 +1,5 @@
 # How to Install a New Addon
-To install a new addon, simply copy and paste an addon's URL from your browser into the URL bar and hit enter!
+To install a new addon, copy & paste an addon's URL from your browser into World of Addons and hit enter!
 
 World of Addons can install any addon from the following sites. 
 * https://www.curseforge.com/wow/addons
