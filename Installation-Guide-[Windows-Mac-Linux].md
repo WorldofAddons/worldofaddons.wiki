@@ -27,4 +27,4 @@ If your computer can run WoW then you can run this.
 # MacOS and Linux Installation
 World of Addons is cross-platform, but for now you will need to [build World of Addons from source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source).
 
-World of Addons for Windows is automatically packaged using [AppVeyor](https://ci.appveyor.com/project/khlam/worldofaddons). We plan to use TravisCI to automatically release for MacOS or Linux, but we haven't had time to do this yet. Pull requests are welcome!
+World of Addons releases for Windows are automatically tested and packaged using [AppVeyor](https://ci.appveyor.com/project/khlam/worldofaddons-7jvip). We plan to use TravisCI to automatically release for MacOS or Linux, but we haven't had time to do this yet. Pull requests are welcome!
