@@ -1,3 +1,5 @@
+<a href="https://discord.gg/NsSM9Fn"><img src="https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&longCache=true&style=flat" /></a>
+
 
 [Home](https://github.com/WorldofAddons/worldofaddons/wiki)
 1. [ Installation Guide ](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D)
