@@ -1,3 +1,9 @@
+
+<p align="center">
+<a href="https://discord.gg/NsSM9Fn"><img src="https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&longCache=true&style=flat" /></a></p>
+
+-----
+
 [Home](https://github.com/WorldofAddons/worldofaddons/wiki)
 1. [ Installation Guide ](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D)
      * [System Requirements](https://github.com/WorldofAddons/worldofaddons/wiki/Installation-Guide-%5BWindows-Mac-Linux%5D#minimum-system-requirements)
@@ -16,6 +22,4 @@
 # Other
 1. [Our Mission](https://github.com/WorldofAddons/worldofaddons/wiki/Our-Mission)
 
-----
-<a href="https://discord.gg/NsSM9Fn"><img src="https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&longCache=true&style=flat" /></a>
 
