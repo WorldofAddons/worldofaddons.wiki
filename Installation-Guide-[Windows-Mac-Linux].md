@@ -17,8 +17,8 @@ If your computer can run WoW then you can run this.
 
      * Note: If following message pops up, click "More Info" and then "Run Anyway"
 
-<img align="center" width="304" height="240" src="https://i.ibb.co/2Ms1gTS/more-info.png">
-<img align="center" width="304" height="240" src="https://i.ibb.co/RhBqP9H/Run-anyway.png">
+<img align="center" width="304" height="240" src="https://raw.githubusercontent.com/WorldofAddons/worldofaddons.github.io/master/images/more-info.png">
+<img align="center" width="304" height="240" src="https://raw.githubusercontent.com/WorldofAddons/worldofaddons.github.io/master/images/Run-anyway.png">
 
 <br></br>
 4. Click the Settings Icon in the top left corner and make sure the Install Location is set to your World of Warcraft Addon folder.
