@@ -15,7 +15,7 @@ If your computer can run WoW then you can run this.
 
 3. Enter the location where you extracted the World of Addons Folder. Launch World of Addons by double-clicking `WorldOfAddons.exe`
 
-     * Note: If following message pops up, click "More Info" and then "Run Anyway"
+     * Note: If following message pops up, click "More Info" and then "Run Anyway". More information: [Issue: #44](https://github.com/WorldofAddons/worldofaddons/issues/44)
 
 <img align="center" width="304" height="240" src="https://raw.githubusercontent.com/WorldofAddons/worldofaddons.github.io/master/images/more-info.png">
 <img align="center" width="304" height="240" src="https://raw.githubusercontent.com/WorldofAddons/worldofaddons.github.io/master/images/Run-anyway.png">
