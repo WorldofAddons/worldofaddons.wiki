@@ -4,7 +4,7 @@ If your computer can run WoW then you can run this.
 
 # Windows Installation
 
-1. Download the [latest WoA release](https://github.com/WorldofAddons/worldofaddons/releases)
+1. Download the [latest WoA release](https://github.com/WorldofAddons/worldofaddons/releases/latest)
 <img align="center" src="https://i.ibb.co/yk8YdVQ/download.png">
 
 2. Extract the contents of the .zip file to any location. World of Addons for Windows is a portable package.
