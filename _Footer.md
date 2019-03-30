@@ -1,1 +1,1 @@
-World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment.
+World of Addons is not affiliated with World of Warcraft or Blizzard Entertainment. We do not claim ownership over any addon or website that distributes addons. All addons or websites mentioned belong to their respective authors.
