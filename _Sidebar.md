@@ -16,7 +16,4 @@
 1. [ Contributing ](https://github.com/WorldofAddons/worldofaddons/wiki/Contributing)
 2. [Building From Source](https://github.com/WorldofAddons/worldofaddons/wiki/Building-World-of-Addons-from-Source)
 
-# Other
-1. [Our Mission](https://github.com/WorldofAddons/worldofaddons/wiki/Our-Mission)
-
 
