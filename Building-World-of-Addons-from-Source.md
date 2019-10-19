@@ -5,7 +5,7 @@ For now, Linux and MacOS users will need to clone the repo and build from source
 
 ## Building from Source
 The following steps detail how to build World of Addons locally.
-1. Install [Electron (https://electronjs.org/)](https://electronjs.org/)
+1. Install [Node (https://nodejs.org/en/download/)](https://nodejs.org/en/download/)
 2. Clone Repo `git clone https://github.com/WorldofAddons/worldofaddons.git`
 3. Install dependencies `npm install`
 4. Build `npm run build`
